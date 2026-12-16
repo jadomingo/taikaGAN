@@ -1,0 +1,20 @@
+{
+  "untrained": {
+    "A->B error vs ground truth": 0.32503536343574524,
+    "B->A error vs ground truth": 0.48427140712738037,
+    "A->B error, stroke pixels": 0.36481595039367676,
+    "B->A error, stroke pixels": 0.37843430042266846,
+    "baseline: do nothing (A vs B)": 0.7615293264389038,
+    "baseline: mean B image": 0.07233866304159164,
+    "baseline: mean B image, strokes": 0.3663978576660156
+  },
+  "trained": {
+    "A->B error vs ground truth": 0.01644202321767807,
+    "B->A error vs ground truth": 0.011158384382724762,
+    "A->B error, stroke pixels": 0.07087962329387665,
+    "B->A error, stroke pixels": 0.04681069031357765,
+    "baseline: do nothing (A vs B)": 0.7577208876609802,
+    "baseline: mean B image": 0.07589707523584366,
+    "baseline: mean B image, strokes": 0.35656312108039856
+  }
+}
